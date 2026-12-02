@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro | NEXUS TECH</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>P&L</h1>
+        <p>Faça seu login!</p>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="cadastro">
+
+            <h2>Cadastro de cliente</h2>
+
+            <!-- FORMULÁRIO -->
+            <form action="#" method="post">
+
+                <label for="nome">Nome completo:</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome completo"
+                    required
+                >
+
+                <label for="email">E-mail:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <label for="senha">Senha:</label>
+
+                <input
+                    type="password"
+                    id="senha"
+                    name="senha"
+                    placeholder="Crie uma senha"
+                    required
+                >
+
+                <label for="nascimento">
+                    Data de nascimento:
+                </label>
+
+                <input
+                    type="date"
+                    id="nascimento"
+                    name="nascimento"
+                    required
+                >
+
+                <label for="preferencia">
+                    Preferência de produtos:
+                </label>
+
+                <select
+                    id="preferencia"
+                    name="preferencia"
+                    required
+                >
+
+                    <option value="">
+                        Selecione uma opção
+                    </option>
+
+                    <option value="blusa">
+                        Blusa
+                    </option>
+
+                    <option value="camiseta">
+                        Camiseta
+                    </option>
+
+                    <option value="tenis">
+                        Tenis
+                    </option>
+
+                    <option value="calca">
+                        Calça
+                    </option>
+
+                    <option value="outros">
+                        Outros acessórios
+                    </option>
+
+                </select>
+
+                <!-- BOTÃO DE ENVIO -->
+                <button type="submit">
+                    Cadastrar
+                </button>
+
+            </form>
+
+            <!-- LINK PARA RETORNAR -->
+            <p class="voltar">
+                Já possui cadastro?
+                <a href="index.html">Voltar para a loja</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="contatos">
+        <p>contatos: pamala&laura@hotmail.com</p>
+        <P>
+            &copy;2026 P&L.
+        </P>
+    </footer>
+    
+
+</body>
+
+</html>
